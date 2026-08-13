@@ -21,9 +21,10 @@ Customer acquisition is more expensive than retention. This project investigates
 - **Dashboard:** Streamlit, Plotly
 
 ## 📊 Dashboard Preview
-*(Yahan apne dashboard ke 2-3 screenshots yahan add karna — GitHub pe image upload karke, ya niche diye tareeke se)*
+
 
 ![Dashboard Overview](screenshots/overview.png)
+
 ![Device Analysis](screenshots/device_analysis.png)
 
 ## 🚀 How to Run Locally
@@ -41,3 +42,18 @@ streamlit run app.py
 ```
 
 ## 📁 Project Structure
+```
+global-smart-device-churn-analysis/
+├── data/
+│   ├── raw/                       # Original dataset
+│   └── processed/                 # Cleaned dataset
+├── notebooks/
+│   └── 01_data_cleaning_eda.ipynb # Data cleaning & EDA
+├── dashboard/
+│   ├── .streamlit/
+│   │   └── config.toml            # Dark theme config
+│   └── app.py                     # Streamlit dashboard
+├── screenshots/                   # Dashboard preview images
+├── requirements.txt
+└── README.md
+```
