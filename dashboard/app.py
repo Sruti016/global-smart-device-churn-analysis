@@ -1,13 +1,31 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
+import os
 
 st.set_page_config(page_title="Smart Device Churn Analysis", layout="wide", page_icon="📱")
+
+st.markdown("""
+    <style>
+    div[data-baseweb="popover"] ul {
+        max-height: 300px;
+        overflow-y: auto !important;
+    }
+    div[data-baseweb="popover"] ul::-webkit-scrollbar {
+        width: 8px;
+    }
+    div[data-baseweb="popover"] ul::-webkit-scrollbar-thumb {
+        background-color: #FF6B6B;
+        border-radius: 4px;
+    }
+    </style>
+""", unsafe_allow_html=True)
 
 st.title("📱 Global Smart Device Sales & Customer Churn Analysis")
 st.write("Analyzing customer purchase behavior and identifying churn drivers")
 
-df = pd.read_csv('../data/processed/mtn_churn_cleaned.csv')
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+df = pd.read_csv(os.path.join(BASE_DIR, '..', 'data', 'processed', 'mtn_churn_cleaned.csv'))
 
 # ---- Sidebar Filters ----
 st.sidebar.header("🔍 Filters")
