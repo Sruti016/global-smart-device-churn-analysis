@@ -1,4 +1,5 @@
 # 📱 Global Smart Device Sales & Customer Churn Analysis
+`🔗 **Live Demo:** [smart-device-churn-analysis.streamlit.app](https://smart-device-churn-analysis.streamlit.app)`
 
 ## 📌 Overview
 This project analyzes customer purchase behavior for MTN's smart device offerings (routers, MiFi, SIM cards) to identify the key factors driving customer churn. The goal is to help understand *why* customers stop buying/using specific tech products.
